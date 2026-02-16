@@ -1,0 +1,9 @@
+{
+  "name": "Pràctica Bioinformàtica",
+  "image": "mcr.microsoft.com/devcontainers/python:3.10", 
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:1": {},
+    "ghcr.io/devcontainers/features/conda:1": {}
+  },
+  "postCreateCommand": "wget -qO- https://get.nextflow.io | bash && chmod +x nextflow && sudo mv nextflow /usr/local/bin/"
+}
